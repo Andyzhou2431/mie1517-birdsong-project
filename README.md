@@ -2,6 +2,8 @@
 
 Course project workspace for bird-song data preparation, conditional diffusion training, evaluation, and report delivery.
 
+Published code repository: [https://github.com/Andyzhou2431/mie1517-birdsong-project](https://github.com/Andyzhou2431/mie1517-birdsong-project)
+
 ## Frozen Final Baseline
 
 The canonical final submission baseline in this workspace is the saved `cfg_guidance_v1` run.
@@ -46,6 +48,8 @@ Export the final walkthrough notebook to HTML:
 python -m nbconvert --to html --execute notebooks/reports/MIE1517_final_report_walkthrough.ipynb --output-dir artifacts/eval/report_preview
 ```
 
+Note: the public repo includes the exported HTML report, but re-executing the notebook requires the external Kaggle dataset plus locally generated artifacts such as cached features and the frozen checkpoint.
+
 ## Optional Reproduction Run
 
 If you want to retrain a comparable baseline instead of relying on the frozen artifacts, write it to a new run directory so the final submission assets stay unchanged:
@@ -73,4 +77,4 @@ project/
 - Training, sampling, and evaluation scripts resolve the project root automatically.
 - The strongest current setup uses classifier-free guidance: label dropout during training plus guided sampling at inference time.
 - The final report notebook is pinned to `cfg_guidance_v1` so future experiments do not silently change the submission content.
-- Before course submission, replace the GitHub placeholder link inside the final walkthrough notebook with the public repository URL.
+- Public repo for submission sharing: [https://github.com/Andyzhou2431/mie1517-birdsong-project](https://github.com/Andyzhou2431/mie1517-birdsong-project)
