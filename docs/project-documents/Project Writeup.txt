@@ -1,0 +1,41 @@
+Project Definition: Generative Bird Chirping (Team 10)
+
+Team Members
+- Timothy Kwong
+- Jiaqi Zhang
+- Han (Sheldon) Mei
+- Andy Zhou
+
+Problem Statement
+Build a conditional generative audio system that creates realistic bird chirps. Given a bird species label as input, the model should output a synthesized chirp waveform with acoustic patterns that resemble real recordings.
+
+Project Objective
+Develop and evaluate a deep generative model for bird-song synthesis, including cross-species style generation, using available bird-audio datasets.
+
+Scope
+- Input: bird species/class condition (label or embedding).
+- Output: generated bird chirp audio.
+- Core tasks:
+  - Data preprocessing and class-balanced train/validation splits.
+  - Model training for conditional audio generation.
+  - Audio post-processing and sample generation.
+  - Multi-method evaluation against real recordings.
+
+Planned Datasets
+- Kaggle Bird Song Data Set: ~9107 samples, 5 classes
+  - https://www.kaggle.com/datasets/vinayshanbhag/bird-song-data-set/data
+- Zenodo Bird Audio Dataset: ~967 samples, 22 classes
+  - https://zenodo.org/records/7828148
+- NIPS4B Challenge (Birdsong): ~1000 samples, 87 classes
+  - https://sabiod.lis-lab.fr/nips4b/challenge1.html
+
+Approach
+- Use a conditional generative architecture (GAN-based or related deep generative model).
+- Represent audio in waveform and/or spectrogram domains for training and analysis.
+- Generate class-conditioned samples and compare against real bird chirps.
+
+Evaluation and Success Criteria
+- Human listening test (blind real-vs-generated A/B style assessment).
+- Spectrogram comparison (pitch, rhythm, and temporal structure).
+- Quantitative metric(s), including Fréchet Audio Distance (FAD), to measure distributional similarity.
+- Project is successful if generated samples are perceptually plausible and statistically close to real bird audio across multiple classes.
